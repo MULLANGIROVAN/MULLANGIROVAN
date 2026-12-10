@@ -143,7 +143,7 @@ A full-stack web application that helps students find and compare universities w
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MULLANGIROVAN/MULLANGIROVAN/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/MULLANGIROVAN/MULLANGIROVAN/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
