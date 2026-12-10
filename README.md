@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center">MULLANGI ROVAN</h1>
+<h1 align="center">Hi there, I am Mullangi Rovan 👋</h1>
 
 <p align="center">
   <b>AI Full Stack Engineer</b> · Java & Spring Boot · GenAI<br/>
