@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f1a,50:1e1b4b,100:0f0f1a&height=230&section=header&text=MULLANGI%20ROVAN&fontSize=50&fontColor=a78bfa&animation=fadeIn&fontAlignY=38&desc=AI%20Full%20Stack%20Engineer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20GenAI&descSize=17&descAlignY=56&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=MULLANGI%20ROVAN&fontSize=52&fontColor=white&desc=AI%20Full%20Stack%20Engineer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20GenAI&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -23,17 +23,8 @@
 
 ## 👨‍💻 `ABOUT ME`
 
-| | |
-|:---|:---|
-| **NAME** | MULLANGI ROVAN |
-| **ROLE** | AI Full Stack Engineer |
-| **LOCATION** | Eluru, Andhra Pradesh, India |
-| **EDUCATION** | B.Tech CSE — IIITDM Kurnool (2023–2027) |
-| **FOCUS** | Backend · Distributed Systems · GenAI |
-| **STATUS** | Open to internships & collaborations |
-
-- 🎓 B.Tech Computer Science @ **IIITDM Kurnool**
-- 🤖 Building **AI-powered applications** — RAG pipelines, LLM APIs, agentic workflows
+- 📍 **Eluru, Andhra Pradesh, India** · B.Tech CSE @ **IIITDM Kurnool** (2023–2027)
+- 🎓 B.Tech CSE @ **IIITDM Kurnool** — building **AI-powered full-stack & backend systems** (RAG, LLM APIs, agentic workflows)
 - ⚙️ Deep into **Java + Spring Boot backend** and **microservices architecture**
 - 🌍 Active **open-source contributor** (FASP-QAT)
 - 🧠 **500+ DSA problems** on LeetCode · **1500+ rating** on CodeChef
