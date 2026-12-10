@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=MULLANGI%20ROVAN&fontSize=52&fontColor=white&desc=AI%20Full%20Stack%20Engineer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20GenAI&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<h1 align="center">MULLANGI ROVAN</h1>
+
+<p align="center">
+  <b>AI Full Stack Engineer</b> · Java & Spring Boot · GenAI<br/>
+  <sub>Eluru, India · B.Tech CSE @ IIITDM Kurnool · Class of 2027</sub>
+</p>
 
 <br/>
 
