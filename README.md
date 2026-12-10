@@ -23,9 +23,9 @@
 
 ## 👨‍💻 `ABOUT ME`
 
-- 📍 **Eluru, Andhra Pradesh, India** · B.Tech CSE @ **IIITDM Kurnool** (2023–2027)
-- 🎓 B.Tech CSE @ **IIITDM Kurnool** — building **AI-powered full-stack & backend systems** (RAG, LLM APIs, agentic workflows)
-- ⚙️ Deep into **Java + Spring Boot backend** and **microservices architecture**
+- 📍 **Eluru, Andhra Pradesh, India** — B.Tech CSE @ **IIITDM Kurnool** (2023–2027), graduating 2027
+- 🤖 AI Full Stack Engineer — **Java, Spring Boot, React** + **GenAI** (RAG, LLM APIs, agentic workflows, LangChain)
+- ⚙️ Deep into **backend & distributed systems** — Kafka, Redis, PostgreSQL, microservices
 - 🌍 Active **open-source contributor** (FASP-QAT)
 - 🧠 **500+ DSA problems** on LeetCode · **1500+ rating** on CodeChef
 - 🏆 **HackerRank Certified Software Engineer** · **10+ hackathons**
