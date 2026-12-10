@@ -12,7 +12,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mullangirovan/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/5397rovan2k15/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rovan_rex/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-2CA641?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/rovan_mullangi?rating=dsa-monday)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mullangirovan.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-5397rovan2k15@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:5397rovan2k15@gmail.com)
 
@@ -20,7 +21,7 @@
 
 ---
 
-## 👨‍� `ABOUT ME`
+## 👨‍💻 `ABOUT ME`
 
 ```text
 ┌──────────────────────────────────────────────────────────┐
@@ -40,7 +41,7 @@
 - ⚙️ Deep into **Java + Spring Boot backend** and **microservices architecture**
 - 🌍 Active **open-source contributor** (FASP-QAT)
 - 🧠 **500+ DSA problems** on LeetCode · **1500+ rating** on CodeChef
-- 🏆 **HackerRank Certified Software Engineer**
+- 🏆 **HackerRank Certified Software Engineer** · **10+ hackathons**
 
 ---
 
@@ -123,7 +124,7 @@
 
 `Java` `Spring Boot` `Spring AI` `PostgreSQL` `pgvector` `Kafka` `Redis` `Docker`
 
-[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
+> 📁 *Code available on request — currently private.*
 
 ---
 
@@ -135,7 +136,7 @@
 
 `Java` `Spring Boot` `Kafka` `Redis` `PostgreSQL` `Docker`
 
-[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/AI-Ecommerce-Platform)
+> 📁 *Code available on request — currently private.*
 
 ---
 
@@ -149,14 +150,25 @@
 
 ---
 
-### `▸ E-Commerce Backend` & `▸ URL Shortener`
+### `▸ University Guidance System`
 
-> Spring Boot REST APIs — user/product/cart/order management (MySQL) and short-URL generation & redirection.
+> Full-stack app helping students find and compare universities worldwide based on academic profile, preferences, and budget.
 
-`Java` `Spring Boot` `MySQL` `REST APIs`
+`JavaScript` `Full Stack`
+
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/university_guidance_management_system)
+
+---
+
+### `▸ More Repos`
 
 [![Repo](https://img.shields.io/badge/ecommerce--backend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/ecommerce-backend)
 [![Repo](https://img.shields.io/badge/urlshortner--backend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/urlshortner-backend)
+[![Repo](https://img.shields.io/badge/Rabi--crop-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/Rabi-crop)
+[![Repo](https://img.shields.io/badge/fasp--api-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/fasp-api)
+[![Repo](https://img.shields.io/badge/QueueX--prototype-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/QueueX-prototype)
+[![Repo](https://img.shields.io/badge/calculator-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/calculator)
+[![Repo](https://img.shields.io/badge/urlshortner--frontend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/urlshortner-frontend)
 
 ---
 
@@ -172,11 +184,12 @@
 
 ## 🏆 `ACHIEVEMENTS & CERTIFICATIONS`
 
-| Metric | Value |
+| Achievement | Link |
 |---|---|
-| 🧠 DSA Problems (LeetCode) | **500+** (200+ medium/hard) |
-| ⚡ CodeChef Rating | **1500+** |
-| 🎓 Certification | **HackerRank — Software Engineer** |
+| 🧠 **500+ DSA problems** — LeetCode (250+ medium/hard) | [Profile](https://leetcode.com/u/rovan_rex/) |
+| ⚡ **1500+ rating** — CodeChef | [Profile](https://www.codechef.com/users/rovan_mullangi?rating=dsa-monday) |
+| 🎓 **HackerRank Certified Software Engineer** | [Certificate](https://www.hackerrank.com/certificates/055e6780e41a) |
+| 🏅 **10+ hackathons** participated | [Certificates](https://drive.google.com/drive/folders/11k_aMli7BQLsYVgYcZe1cO17iwpc36hc?usp=sharing) |
 
 ---
 
@@ -184,20 +197,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MULLANGIROVAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&text_color=c9d1d9" width="49%" alt="Top Languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=MULLANGIROVAN&show_icons=true&bg_color=0D1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&border_color=1e1b4b" width="49%" alt="GitHub Stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&bg_color=0D1117&title_color=a78bfa&text_color=c9d1d9&border_color=1e1b4b" width="49%" alt="Top Languages"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=MULLANGIROVAN&theme=highcontrast&hide_border=false&border=a78bfa&background=0D1117&ring=a78bfa&fire=a78bfa&currentspace=0D1117&currentspacegradient=a78bfa,1e1b4b&sidelabels=a78bfa&dates=8b949e" alt="Contribution Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MULLANGIROVAN&bg_color=0D1117&color=a78bfa&line=a78bfa&point=22d3ee&area=true&area_color=1e1b4b&hide_border=true" alt="Activity Graph"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/MULLANGIROVAN/MULLANGIROVAN/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -230,7 +235,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mullangirovan/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/5397rovan2k15/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rovan_rex/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mullangirovan.vercel.app/)
 
 <br/>
