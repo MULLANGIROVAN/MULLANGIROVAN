@@ -11,6 +11,10 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logoColor=white)](https://mullangirovan.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-5397rovan2k15@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:5397rovan2k15@gmail.com)
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=MULLANGIROVAN&color=a78bfa&style=flat&label=PROFILE+VIEWS&logo=github" alt="Profile views"/>
+
 </div>
 
 ---
@@ -157,6 +161,10 @@
 | 🎓 **HackerRank Certified Software Engineer** | [Certificate](https://www.hackerrank.com/certificates/055e6780e41a) |
 | 🏅 **10+ hackathons** participated | [Certificates](https://drive.google.com/drive/folders/11k_aMli7BQLsYVgYcZe1cO17iwpc36hc?usp=sharing) |
 
+<br/>
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/rovan_rex?theme=dark&font=Fira%20Code&ext=heatmap)
+
 ---
 
 ## 📊 `ANALYTICS`
@@ -169,6 +177,10 @@
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=MULLANGIROVAN&theme=highcontrast&hide_border=false&border=a78bfa&background=0D1117&ring=a78bfa&fire=a78bfa&currentspace=0D1117&currentspacegradient=a78bfa,1e1b4b&sidelabels=a78bfa&dates=8b949e" alt="Contribution Streak"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/MULLANGIROVAN/MULLANGIROVAN/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
