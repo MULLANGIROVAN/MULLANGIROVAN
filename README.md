@@ -127,11 +127,11 @@ A full-stack web application that helps students find and compare universities w
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MULLANGIROVAN&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=MULLANGIROVAN&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br><br>
 
 <img width="60%" src="https://streak-stats.demolab.com?user=MULLANGIROVAN&theme=tokyonight&hide_border=true" />
 
