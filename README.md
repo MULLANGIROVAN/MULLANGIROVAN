@@ -1,69 +1,87 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:0D1117&height=220&section=header&text=MULLANGI%20ROVAN&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Open%20Source%20Enthusiast%20%7C%20AI%20Integration&descSize=18&descAlignY=55&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f1a,50:1e1b4b,100:0f0f1a&height=230&section=header&text=MULLANGI%20ROVAN&fontSize=50&fontColor=a78bfa&animation=fadeIn&fontAlignY=38&desc=AI%20Full%20Stack%20Engineer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20GenAI&descSize=17&descAlignY=56&descColor=94a3b8" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/MULLANGIROVAN">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1200&color=00FF41&center=true&vCenter=true&width=720&lines=ACCESS+GRANTED...;MULLANGI+ROVAN;JAVA+BACKEND+DEVELOPER;SPRING+BOOT+%7C+MICROSERVICES;OPEN+SOURCE+%7C+AI+INTEGRATION;SYSTEM+ONLINE+%E2%9C%93" alt="Typing SVG"/>
-</a>
+**`> Computer Science Undergraduate building AI-powered backend systems`**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=a78bfa&center=true&vCenter=true&width=680&lines=B.Tech+CS+%40+IIITDM+Kurnool+%7C+Class+of+2027;Java+%7C+Spring+Boot+%7C+React;GenAI+%7C+LangChain+%7C+RAG+%7C+AI+Agents;Kafka+%7C+PostgreSQL+%7C+Redis+%7C+Docker;500%2B+DSA+problems+%7C+1500%2B+CodeChef+rating;Open+Source+Contributor+%7C+OSS+%F0%9F%9A%80" alt="Typing SVG"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/mullangirovan/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00FF41?style=for-the-badge&logo=vercel&logoColor=black)](https://mullangirovan.vercel.app/)
-[![Email](https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mullangirovan/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/5397rovan2k15/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mullangirovan.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-5397rovan2k15@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:5397rovan2k15@gmail.com)
 
 </div>
 
 ---
 
-## 🖥️ `SYSTEM PROFILE`
+## 👨‍� `ABOUT ME`
 
-```bash
-┌────────────────────────────────────────────────┐
-│              USER INFORMATION                 │
-├────────────────────────────────────────────────┤
-│ NAME      : MULLANGI ROVAN                     │
-│ ROLE      : JAVA BACKEND DEVELOPER             │
-│ EDUCATION : B.TECH — COMPUTER SCIENCE          │
-│ INSTITUTE : IIITDM KURNOOL                     │
-│ BATCH     : 2023 — 2027                        │
-│ LOCATION  : INDIA                              │
-│ STATUS    : BUILDING / LEARNING / SHIPPING     │
-└────────────────────────────────────────────────┘
+```text
+┌──────────────────────────────────────────────────────────┐
+│                    USER PROFILE                          │
+├──────────────────────────────────────────────────────────┤
+│ NAME      : MULLANGI ROVAN                               │
+│ ROLE      : AI Full Stack Engineer                       │
+│ LOCATION  : Eluru, Andhra Pradesh, India                 │
+│ EDUCATION : B.Tech CSE — IIITDM Kurnool (2023–2027)      │
+│ FOCUS     : Backend · Distributed Systems · GenAI        │
+│ STATUS    : Open to internships & collaborations         │
+└──────────────────────────────────────────────────────────┘
 ```
 
-> ☕ Backend engineer obsessed with **Java, Spring Boot, and distributed systems**.
-> 🤖 Exploring **AI-powered applications, RAG pipelines, and LLM integrations**.
-> 🌍 Contributing to open source and preparing for **GSoC 2027**.
-> 🧠 **500+ LeetCode problems solved** — algorithms are second nature.
-> 🚀 Building scalable, production-ready software that actually ships.
+- 🎓 B.Tech Computer Science @ **IIITDM Kurnool**
+- 🤖 Building **AI-powered applications** — RAG pipelines, LLM APIs, agentic workflows
+- ⚙️ Deep into **Java + Spring Boot backend** and **microservices architecture**
+- 🌍 Active **open-source contributor** (FASP-QAT)
+- 🧠 **500+ DSA problems** on LeetCode · **1500+ rating** on CodeChef
+- 🏆 **HackerRank Certified Software Engineer**
 
 ---
 
-## ⚔️ `TECH ARSENAL`
+## 🛠️ `SKILLS ARSENAL`
 
 <details open>
-<summary><b>▸ Programming Languages</b></summary>
+<summary><b>▸ Languages</b></summary>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </details>
 
 <details>
-<summary><b>▸ Backend & Frameworks</b></summary>
+<summary><b>▸ Backend & Distributed Systems</b></summary>
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=microservices&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>▸ AI & GenAI</b></summary>
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-00D4FF?style=for-the-badge)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-A78BFA?style=for-the-badge)
 
 </details>
 
@@ -71,99 +89,111 @@
 <summary><b>▸ Frontend</b></summary>
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 </details>
 
 <details>
-<summary><b>▸ Database & Infrastructure</b></summary>
+<summary><b>▸ Databases, DevOps & Tools</b></summary>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </details>
 
 ---
 
-## 🚀 `PROJECT DATABASE`
+## 🚀 `FEATURED PROJECTS`
 
-### `01 // FitGenie` — *Featured*
+### `▸ DocuRAG` — Multi-Tenant AI Knowledge Assistant
 
-> AI-powered personalized **fitness & wellness coach** — a Streamlit chatbot that generates customized workout plans using **Gemini LLM** with **RAG grounding** over an approved knowledge base, CoT prompting, and responsible-AI guardrails.
+> A production-grade **RAG platform** built on **Spring AI + PostgreSQL pgvector** — answers questions over uploaded documents with source citations, Kafka-based async ingestion, tenant isolation, and Redis semantic caching.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-886FBF?style=flat-square&logo=googlegemini&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-00D4FF?style=flat-square)
+**Highlights:** Multi-tenant JWT isolation · Kafka ingestion pipeline (idempotent consumers + DLQ) · pgvector semantic search · SSE streaming · Retrieval quality evaluated on 100+ questions
 
-[![Repository](https://img.shields.io/badge/REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN/Fitgenie)
+`Java` `Spring Boot` `Spring AI` `PostgreSQL` `pgvector` `Kafka` `Redis` `Docker`
 
----
-
-### `02 // AI-Ecommerce-Platform`
-
-AI-powered e-commerce platform built using Java, Spring Boot, Node.js, Python, and a microservices-oriented architecture.
-
-**Focus:** Backend Engineering | Microservices | AI Integration
-
-[![Repository](https://img.shields.io/badge/REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN/AI-Ecommerce-Platform)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
 
 ---
 
-### `03 // E-Commerce Backend`
+### `▸ E-Commerce Microservices Platform`
 
-Java Spring Boot backend providing REST APIs for user management, products, shopping cart, and order processing with MySQL persistence.
+> Decomposed an e-commerce backend into **7 independently deployable microservices** — users, products, orders, payments, inventory, notifications, API gateway.
 
-**Stack:** Java | Spring Boot | MySQL | REST APIs
+**Highlights:** Async order processing via Kafka · JWT + RBAC security · Redis caching · **1K+ req/min @ <300ms p95** load-tested
 
-[![Repository](https://img.shields.io/badge/REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN/ecommerce-backend)
+`Java` `Spring Boot` `Kafka` `Redis` `PostgreSQL` `Docker`
 
----
-
-### `04 // URL Shortener Backend`
-
-Backend that generates short URLs and redirects users to original URLs through RESTful APIs.
-
-**Stack:** Java | Spring Boot | REST APIs
-
-[![Repository](https://img.shields.io/badge/REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN/urlshortner-backend)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/AI-Ecommerce-Platform)
 
 ---
 
-### `05 // University Guidance Management System`
+### `▸ FitGenie` — AI Fitness & Wellness Coach
 
-Full-stack application helping students find and compare universities worldwide based on academic profile, preferences, and budget.
+> Personalized fitness coach chatbot — **Gemini LLM** + **RAG grounding**, CoT prompting toggle, and responsible-AI guardrails in a Streamlit app.
 
-**Stack:** JavaScript | Full Stack
+`Python` `Streamlit` `Gemini` `RAG`
 
-[![Repository](https://img.shields.io/badge/REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN/university_guidance_management_system)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/Fitgenie)
 
 ---
 
-## 📊 `SYSTEM ANALYTICS`
+### `▸ E-Commerce Backend` & `▸ URL Shortener`
+
+> Spring Boot REST APIs — user/product/cart/order management (MySQL) and short-URL generation & redirection.
+
+`Java` `Spring Boot` `MySQL` `REST APIs`
+
+[![Repo](https://img.shields.io/badge/ecommerce--backend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/ecommerce-backend)
+[![Repo](https://img.shields.io/badge/urlshortner--backend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN/urlshortner-backend)
+
+---
+
+## 💼 `EXPERIENCE`
+
+### `▸ Open Source Contributor — FASP-QAT` · *Sep 2026 – Present*
+
+- 🛠️ Fixed inconsistent Jira Service Desk API response types and error handling in a Java/Spring application
+- 🔒 Improved API type safety — replaced raw `ResponseEntity` with parameterized `ResponseEntity<String>`
+- 📚 Added Javadocs and improved `RestClientException` handling; submitted **PR #22** (Issue #20) — validated with 7 passing tests
+
+---
+
+## 🏆 `ACHIEVEMENTS & CERTIFICATIONS`
+
+| Metric | Value |
+|---|---|
+| 🧠 DSA Problems (LeetCode) | **500+** (200+ medium/hard) |
+| ⚡ CodeChef Rating | **1500+** |
+| 🎓 Certification | **HackerRank — Software Engineer** |
+
+---
+
+## 📊 `ANALYTICS`
 
 <div align="center">
 
-<a href="https://github.com/MULLANGIROVAN">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MULLANGIROVAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/MULLANGIROVAN">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=c9d1d9" alt="Top Languages"/>
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=MULLANGIROVAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MULLANGIROVAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&text_color=c9d1d9" width="49%" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=MULLANGIROVAN&theme=highcontrast&hide_border=false&border=00FF41&background=0D1117&ring=00FF41&fire=00FF41&currentspace=0D1117&currentspacegradient=00FF41,1a1a2e&sidelabels=00FF41&dates=8b949e&currentspacecolor=1a1a2e" alt="Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=MULLANGIROVAN&theme=highcontrast&hide_border=false&border=a78bfa&background=0D1117&ring=a78bfa&fire=a78bfa&currentspace=0D1117&currentspacegradient=a78bfa,1e1b4b&sidelabels=a78bfa&dates=8b949e" alt="Contribution Streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MULLANGIROVAN&bg_color=0D1117&color=00FF41&line=00FF41&point=00FF41&area=true&area_color=1a1a2e&hide_border=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MULLANGIROVAN&bg_color=0D1117&color=a78bfa&line=a78bfa&point=22d3ee&area=true&area_color=1e1b4b&hide_border=true" alt="Activity Graph"/>
 
 <br/>
 
@@ -173,42 +203,38 @@ Full-stack application helping students find and compare universities worldwide 
 
 ---
 
-## 🎯 `CURRENT MISSION`
+## 🎯 `CURRENT FOCUS`
 
 ```text
-┌──[rovan@matrix]─[~/mission]
+┌──[rovan@dev]─[~/focus]
 │
-├── [✓] Java Backend Projects
-├── [✓] AI Integration (RAG + LLM)
-├── [✓] 500+ LeetCode Problems
-├── [ ] Contribute to Major OSS Projects
-├── [ ] GSoC 2027
-├── [ ] Master Microservices & Distributed Systems
-├── [ ] Ship Production-Ready Applications
+├── [✓] Production-grade RAG systems (DocuRAG)
+├── [✓] Microservices at scale
+├── [✓] Open-source contributions
+├── [ ] Deeper agentic AI workflows
+├── [ ] Distributed systems mastery
+├── [ ] Internships → Full-time backend roles
 │
-└── STATUS: MISSION IN PROGRESS... ▓▓▓▓▓▓░░░░ 75%
+└── STATUS: BUILDING... ▓▓▓▓▓▓▓▓░░ 80%
 ```
 
 ---
 
-## 📫 `ESTABLISH CONNECTION`
+## 📫 `GET IN TOUCH`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/mullangirovan/)
-[![GitHub](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MULLANGIROVAN)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00FF41?style=for-the-badge&logo=vercel&logoColor=black)](https://mullangirovan.vercel.app/)
+📍 Eluru, Andhra Pradesh, India &nbsp;·&nbsp; 📞 +91 70133 95550 &nbsp;·&nbsp; ✉️ 5397rovan2k15@gmail.com
 
 <br/>
 
-```bash
-$ git commit -m "learning  more  every  day"
-$ git push origin main
-✔ deployed to production
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mullangirovan/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MULLANGIROVAN)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/5397rovan2k15/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mullangirovan.vercel.app/)
 
-### `> THE MATRIX IS IN YOUR CODE.`
+<br/>
 
-**`[ SYSTEM ONLINE // KEEP BUILDING ]`** 🟢
+`> "First solve the problem. Then write the code." — John Johnson`
 
 </div>
