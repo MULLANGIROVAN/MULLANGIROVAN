@@ -23,18 +23,14 @@
 
 ## 👨‍💻 `ABOUT ME`
 
-```text
-┌──────────────────────────────────────────────────────────────────────────┐
-│                            USER PROFILE                                 │
-├──────────────────────────────────────────────────────────────────────────┤
-│ NAME      : MULLANGI ROVAN                                              │
-│ ROLE      : AI Full Stack Engineer                                      │
-│ LOCATION  : Eluru, Andhra Pradesh, India                                │
-│ EDUCATION : B.Tech CSE — IIITDM Kurnool (2023–2027)                     │
-│ FOCUS     : Backend · Distributed Systems · GenAI                       │
-│ STATUS    : Open to internships & collaborations                        │
-└──────────────────────────────────────────────────────────────────────────┘
-```
+| | |
+|:---|:---|
+| **NAME** | MULLANGI ROVAN |
+| **ROLE** | AI Full Stack Engineer |
+| **LOCATION** | Eluru, Andhra Pradesh, India |
+| **EDUCATION** | B.Tech CSE — IIITDM Kurnool (2023–2027) |
+| **FOCUS** | Backend · Distributed Systems · GenAI |
+| **STATUS** | Open to internships & collaborations |
 
 - 🎓 B.Tech Computer Science @ **IIITDM Kurnool**
 - 🤖 Building **AI-powered applications** — RAG pipelines, LLM APIs, agentic workflows
