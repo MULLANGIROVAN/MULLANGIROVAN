@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=1200&color=a78bfa&center=true&vCenter=true&width=720&lines=Hi+there%2C+I+am+Mullangi+Rovan+%F0%9F%91%8B;AI+Full+Stack+Engineer+%7C+Java+%26+Spring+Boot+%7C+GenAI;B.Tech+CS+%40+IIITDM+Kurnool+%7C+Class+of+2027;Eluru%2C+India+%7C+Open+Source+Contributor;GenAI+%7C+LangChain+%7C+RAG+%7C+AI+Agents;Kafka+%7C+PostgreSQL+%7C+Redis+%7C+Docker;500%2B+DSA+problems+%7C+1500%2B+CodeChef+rating" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=1200&color=a78bfa&center=true&vCenter=true&width=720&lines=Hi+there%2C+I+am+Mullangi+Rovan+%F0%9F%91%8B;AI+FullStack+Engineer+%7C+Java+%26+Spring+Boot+%7C+GenAI;B.Tech+CS+%40+IIITDM+Kurnool+%7C+Class+of+2027;Eluru%2C+India+%7C+Open+Source+Contributor;GenAI+%7C+LangChain+%7C+RAG+%7C+AI+Agents;Kafka+%7C+PostgreSQL+%7C+Redis+%7C+Docker;500%2B+DSA+problems+%7C+1500%2B+CodeChef+rating" alt="Typing SVG"/>
 
 <br/>
 
